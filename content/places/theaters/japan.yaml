@@ -121,6 +121,66 @@ united-cinema-toshimaen:
         ja:
           hall_note: '音響は少し大きすぎるが、迫力があって気持ちいい。スクリーンは IMAX らしさがあって良いが、美麗華（Miramar）には及ばない'
 
+
+shinjuku-piccadilly:
+  name: 新宿ピカデリー
+  lat: 35.6927068
+  lon: 139.7036099
+  address: 東京都新宿区新宿3-15-15
+  country: 日本
+  city: 東京
+  district: 新宿
+  items:
+    - hall: Screen 1
+      format: 2D 廳
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: 畫面和音響都很棒
+      seat_note: 座椅很舒服。上次坐得偏後，還看不出哪一排比較好
+      translations:
+        ja:
+          hall_note: '映像も音響もすごくいい'
+          seat_note: '座り心地がとてもいい。前回は後ろ寄りの席だったので、どの列がいいかはまだ分からない'
+
+
+grand-cinema-sunshine-ikebukuro:
+  name: グランドシネマサンシャイン 池袋
+  lat: 35.730977
+  lon: 139.716393
+  address: 東京都豊島区東池袋1-30-3 グランドスケープ池袋 12F
+  country: 日本
+  city: 東京
+  district: 豊島
+  items:
+    - hall: シアター12
+      format: IMAX
+      hall_note: IMAX Laser GT，螢幕寬 25.8 公尺、高 18.9 公尺
+      translations:
+        ja:
+          hall_note: 'IMAXレーザー／GTテクノロジー。スクリーンは幅 25.8 m、高さ 18.9 m'
+
+
+marunouchi-piccadilly:
+  name: 丸の内ピカデリー
+  lat: 35.673411
+  lon: 139.763266
+  address: 東京都千代田区有楽町2-5-1 有楽町マリオン別館5F
+  country: 日本
+  city: 東京
+  district: 千代田
+  items:
+    - hall: Dolby Cinema
+      format: Dolby Cinema
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: 音響體驗非常棒
+      seat_note: 座椅很舒服。上次坐得偏後，還看不出哪一排比較好
+      translations:
+        ja:
+          hall_note: '音響がとにかく素晴らしかった'
+          seat_note: '座り心地がとてもいい。前回は後ろ寄りの席だったので、どの列がいいかはまだ分からない'
+
+
 cinema-sunshine-masaki:
   name: シネマサンシャイン エミフルMASAKI
   lat: 33.7881083

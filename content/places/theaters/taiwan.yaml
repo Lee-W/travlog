@@ -547,6 +547,15 @@ showtime-nangang:
         ja:
           hall_note: '音はなかなかいいが、好きとまでは言えない'
           seat_note: '1 列目は特殊席。2 列目の中央だけおすすめ'
+    - hall: "23 廳"
+      format: 2D 廳
+      recommended_rows: "2"
+      alt_rows: ""
+      hall_note: ""
+      seat_note: 上次坐 2 還行，試試看 1 應該也沒差
+      translations:
+        ja:
+          seat_note: '前回は 2 列目で悪くなかった。1 列目を試してみても、たぶん大差はなさそう'
 
 
 showtime-ximending:
