@@ -113,13 +113,14 @@ united-cinema-toshimaen:
           seat_note: 'D 列がベスト。E 列も許容範囲だが少し後ろ寄り'
     - hall: Screen 8
       format: IMAX
-      recommended_rows: ""
+      recommended_rows: "D"
       alt_rows: ""
-      hall_note: 音響有點太大聲，不過聽起來很過癮。螢幕不錯、有 IMAX 感，但還是比不上美麗華
-      seat_note: ""
+      hall_note: 影音整體都很不錯。音響有點太大聲，不過聽起來很過癮。螢幕有 IMAX 感，但還是比不上美麗華
+      seat_note: D-7 的位置很完美
       translations:
         ja:
-          hall_note: '音響は少し大きすぎるが、迫力があって気持ちいい。スクリーンは IMAX らしさがあって良いが、美麗華（Miramar）には及ばない'
+          hall_note: '映像も音も全体的にかなりいい。音響は少し大きすぎるが、迫力があって気持ちいい。スクリーンは IMAX らしさがあるが、美麗華（Miramar）には及ばない'
+          seat_note: 'D-7 の位置は文句なし'
 
 
 shinjuku-piccadilly:
