@@ -1,11 +1,10 @@
 Title: 2026 Spotify 年度回顧
-Date: 2026-12-03 17:09 +0800
+Date: 2026-12-04 00:41 +0900
 Category: Review
 Tags: Spotify 年度回顧, Music, Anime
 Slug: 2026-spotify-wrapped
 Authors: Wei Lee
 Lang: zh-tw
-Status: draft
 
 一年一度沒人在乎的 Spotify 回顧又來囉～
 去年沒人在乎的回顧在這：[2025 Spotify 年度回顧]({filename}/posts/review/2026/06-2025-spotify-wrapped.md)
