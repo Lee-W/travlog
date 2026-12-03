@@ -20,11 +20,11 @@ uv run inv reserve         # Build then serve
 uv run inv livereload      # Build and serve with live reload on file changes
 uv run inv clean           # Remove generated files in output/
 uv run inv preview         # Build production version (uses publishconf.py)
-uv run inv build_publish   # Build production version with publishconf.py (alias for preview)
+uv run inv build-publish   # Build production version with publishconf.py (alias for preview)
 uv run inv style           # Run ruff linting + commitizen commit style check
 uv run inv format          # Auto-fix ruff format + lint issues
-uv run inv security_check  # Run pip-audit on dependencies
-uv run inv check_and_remove_image_exif_gps_info  # Strip GPS EXIF from images
+uv run inv security-check  # Run pip-audit on dependencies
+uv run inv check-and-remove-image-exif-gps-info  # Strip GPS EXIF from images
 ```
 
 Build with pagefind search index:
@@ -36,9 +36,17 @@ uv run inv build --build-pagefind
 Create new content:
 
 ```bash
-uv run inv new_post --title "Title" --category "Review"          # New post
-uv run inv new_draft --title "Title" --category "Travel"         # New draft (Status: draft)
-uv run inv new_seasonal_review --year 2026 --season spring       # New 本季看什麼 post
+uv run inv new-post --title "Title" --category "Review"          # New post
+uv run inv new-draft --title "Title" --category "Travel"         # New draft (Status: draft)
+uv run inv new-seasonal-review --year 2026 --season spring       # New 本季看什麼 post
+```
+
+Task names use hyphens; the underscore form (`inv new_draft`) fails with "No idea what 'new_draft' is!".
+
+`new-post` and `new-draft` derive the filename and `Slug` from the title, and CJK characters are kept as-is. For a non-ASCII title, pass `--slug`:
+
+```bash
+uv run inv new-draft --title "2026 Spotify 年度回顧" --category "Review" --slug 2026-spotify-wrapped
 ```
 
 ## Architecture
