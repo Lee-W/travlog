@@ -24,9 +24,9 @@ livereload/reserve), which call it automatically.
 
 from __future__ import annotations
 
-import os
 import re
 import sys
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -36,11 +36,6 @@ SOURCE = Path("content/data")
 TARGET = Path(".ja-data/data")
 PLACES_SOURCE = Path("content/places")
 PLACES_TARGET = Path(".ja-data/places")
-
-# Temporary files are dot-prefixed and not .yaml/.yml/.json, so readers of the
-# trees (pelican-osm, pelican-tabular) never pick them up.
-TEMP_PREFIX = ".ja-tmp-"
-TEMP_SUFFIX = ".tmp"
 
 # Place names as they appear in content/places/**, mapped to how they are
 # written in Japanese. Only the values that actually differ are listed; every
@@ -162,15 +157,6 @@ def localize_places(node: Any) -> int:
     return changed
 
 
-def write_atomically(path: Path, content: bytes) -> None:
-    """Replace `path` with `content` without ever exposing a partial file."""
-    if path.exists() and path.read_bytes() == content:
-        return
-    temp_path = path.with_name(f"{TEMP_PREFIX}{path.name}{TEMP_SUFFIX}")
-    temp_path.write_bytes(content)
-    os.replace(temp_path, path)
-
-
 def remove_leftovers(target: Path, keep: set[Path]) -> None:
     """Delete everything under `target` that is not in `keep`, then empty dirs."""
     for path in sorted(target.rglob("*"), reverse=True):
@@ -182,37 +168,51 @@ def remove_leftovers(target: Path, keep: set[Path]) -> None:
 
 
 def copy_tree(source: Path, target: Path, transform) -> tuple[int, int]:
-    """Mirror `source` into `target`.
+    """Render `source`, then sync the generated files into `target`.
 
     `transform(document, relative_path)` runs over each YAML document and
-    returns how many values it changed.
-
-    The target is synced in place and every file is swapped in atomically, so
-    a reader (a running `pelican -r`) never finds a file missing or half
-    written; files whose source is gone are removed afterwards.
+    returns how many values it changed. Existing files remain readable during
+    rendering and each changed file is published atomically.
     """
-    target.mkdir(parents=True, exist_ok=True)
-    for temp_path in target.rglob(f"{TEMP_PREFIX}*{TEMP_SUFFIX}"):
-        temp_path.unlink()
+    target.parent.mkdir(parents=True, exist_ok=True)
     files = touched = 0
-    written: set[Path] = set()
-    for source_path in sorted(source.rglob("*")):
-        if source_path.is_dir():
-            continue
-        target_path = target / source_path.relative_to(source)
-        target_path.parent.mkdir(parents=True, exist_ok=True)
-        written.add(target_path)
-        if source_path.suffix.lower() not in (".yaml", ".yml"):
-            write_atomically(target_path, source_path.read_bytes())
-            continue
-        document = yaml.safe_load(source_path.read_text(encoding="utf-8"))
-        touched += transform(document, source_path.relative_to(source))
-        content = yaml.safe_dump(
-            document, allow_unicode=True, sort_keys=False, width=10**6
-        )
-        write_atomically(target_path, content.encode("utf-8"))
-        files += 1
-    remove_leftovers(target, written)
+    with tempfile.TemporaryDirectory(dir=target.parent) as staging_dir:
+        staging = Path(staging_dir)
+        written: set[Path] = set()
+        for source_path in sorted(source.rglob("*")):
+            if source_path.is_dir():
+                continue
+            relative = source_path.relative_to(source)
+            staged_path = staging / relative
+            staged_path.parent.mkdir(parents=True, exist_ok=True)
+            written.add(target / relative)
+            if source_path.suffix.lower() not in (".yaml", ".yml"):
+                staged_path.write_bytes(source_path.read_bytes())
+                continue
+            document = yaml.safe_load(source_path.read_text(encoding="utf-8"))
+            touched += transform(document, relative)
+            staged_path.write_text(
+                yaml.safe_dump(
+                    document, allow_unicode=True, sort_keys=False, width=10**6
+                ),
+                encoding="utf-8",
+            )
+            files += 1
+
+        # Clear obsolete paths before publishing so files can become directories
+        # and vice versa.
+        remove_leftovers(target, written)
+        target.mkdir(exist_ok=True)
+        for target_path in sorted(written):
+            staged_path = staging / target_path.relative_to(target)
+            if (
+                target_path.is_file()
+                and target_path.read_bytes() == staged_path.read_bytes()
+            ):
+                continue
+            target_path.parent.mkdir(parents=True, exist_ok=True)
+            staged_path.replace(target_path)
+
     return files, touched
 
 
