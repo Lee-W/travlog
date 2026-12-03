@@ -51,3 +51,54 @@ body.site-travlog {
     margin-inline: -60px;
   }
 }
+
+/* Spotify 年度回顧的截圖是 1080x1920 的直式手機畫面，撐滿 820px 內容欄會
+   比螢幕還高。路徑含 spotify-wrapped/ 的圖與影片 poster 一律縮到最寬 320px
+   （不超過容器）。選擇器權重高於主題的 .post-content img，圓角在此重申。 */
+.post-content img[src*="spotify-wrapped/"],
+.post-content video[poster*="spotify-wrapped/"] {
+  display: block;
+  max-width: min(100%, 320px);
+  height: auto;
+  border-radius: var(--radius-medium);
+}
+
+/* 主題對 .post-content 的直接子元素設了 min-width: 100%，並用 align-items:
+   center 置中；<video> 是直接子元素，需解除才縮得下來，並靠左與圖片對齊。 */
+.post-content > video[poster*="spotify-wrapped/"] {
+  min-width: 0;
+  align-self: flex-start;
+}
+
+/* 並排：<div class="shot-row" markdown> 裡每張圖一段。每格等寬、最寬 320px，
+   窄螢幕（<= 700px）固定兩欄；md_in_html 與 nl2br 帶來的 <p> 邊距與 <br> 在此清掉。 */
+.post-content .shot-row {
+  display: grid;
+  --shot-cols: 2;
+  grid-template-columns: repeat(var(--shot-cols), minmax(0, 320px));
+  gap: 0.75rem;
+  margin: 0 0 var(--flow-block);
+}
+
+@media only screen and (min-width: 701px) {
+  .post-content .shot-row:has(> :nth-child(3)) {
+    --shot-cols: 3;
+  }
+
+  .post-content .shot-row:has(> :nth-child(4)) {
+    --shot-cols: 4;
+  }
+}
+
+.post-content .shot-row > p {
+  margin: 0;
+}
+
+.post-content .shot-row br {
+  display: none;
+}
+
+.post-content .shot-row img[src*="spotify-wrapped/"] {
+  width: 100%;
+  max-width: none;
+}
