@@ -72,7 +72,7 @@ Lang: zh-tw
 
 ![IMG_0378](/images/post-images/2026/2025-spotify-wrapped/IMG_0378.JPG)
 
-最喜歡的節目依然是 [尼我喝牛奶](https://neildrinkmilk.firstory.io/)
+最喜歡的節目依然是 [尼我喝牛奶](https://open.firstory.fm/user/cjyqpmw8l2qci07437m3pfqe6)
 不過股癌實在更新太快
 其他就是 [志祺的訪談](https://open.firstory.me/user/shasha77)、[報導者](https://www.twreporter.org/categories/podcast)
 還有聽起來很輕鬆的 [Python Bytes](https://pythonbytes.fm/)
