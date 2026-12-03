@@ -135,12 +135,12 @@ shinjuku-piccadilly:
       format: 2D 廳
       recommended_rows: ""
       alt_rows: ""
-      hall_note: 畫面和音響都很棒
-      seat_note: 座椅很舒服。上次坐得偏後，還看不出哪一排比較好
+      hall_note: 沒有規格外的表現，但在 2D 廳裡面非常優秀
+      seat_note: 座椅很舒服。坐哪可能都不錯
       translations:
         ja:
-          hall_note: '映像も音響もすごくいい'
-          seat_note: '座り心地がとてもいい。前回は後ろ寄りの席だったので、どの列がいいかはまだ分からない'
+          hall_note: '規格外というほどではないけど、2D スクリーンとしてはかなり優秀'
+          seat_note: '座り心地がとてもいい。どの席に座ってもよさそう'
 
 
 grand-cinema-sunshine-ikebukuro:
@@ -171,14 +171,14 @@ marunouchi-piccadilly:
   items:
     - hall: Dolby Cinema
       format: Dolby Cinema
-      recommended_rows: ""
+      recommended_rows: "G"
       alt_rows: ""
       hall_note: 音響體驗非常棒
-      seat_note: 座椅很舒服。上次坐得偏後，還看不出哪一排比較好
+      seat_note: 上次坐 F 有點太前面，沒有不行，但稍微往後比較輕鬆
       translations:
         ja:
           hall_note: '音響がとにかく素晴らしかった'
-          seat_note: '座り心地がとてもいい。前回は後ろ寄りの席だったので、どの列がいいかはまだ分からない'
+          seat_note: '前回座った F 列は少し前すぎた。観られないほどではないけれど、もう少し後ろのほうが楽に観られる'
 
 
 cinema-sunshine-masaki:

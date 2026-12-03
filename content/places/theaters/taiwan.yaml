@@ -106,6 +106,14 @@ vieshow-qsquare:
         ja:
           hall_note: '音響はあまりよくない'
           seat_note: 'E 列で大丈夫。D 列も試せる'
+    - hall: "6 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: 普通
+      seat_note: ""
+      translations:
+        ja:
+          hall_note: 'ふつう'
     - hall: "7 廳"
       format: 2D 廳
       recommended_rows: "E~F"
@@ -203,6 +211,14 @@ vieshow-xinyi:
       alt_rows: ""
       hall_note: ""
       seat_note: ""
+    - hall: "9 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: 普通
+      seat_note: ""
+      translations:
+        ja:
+          hall_note: 'ふつう'
     - hall: "12 廳"
       format: 2D 廳
       recommended_rows: "E"
@@ -222,6 +238,14 @@ vieshow-xinyi:
       translations:
         ja:
           seat_note: 'E 列で大丈夫。D 列も試せる'
+    - hall: "14 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: 普通
+      seat_note: ""
+      translations:
+        ja:
+          hall_note: 'ふつう'
     - hall: "15 廳"
       format: 2D 廳
       recommended_rows: "B~C"
@@ -269,6 +293,11 @@ vieshow-lalaport-nangang:
   city: 臺北市
   district: 南港
   items:
+    - hall: "5 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: ""
+      seat_note: ""
     - hall: "6 廳"
       format: 2D 廳
       recommended_rows: "D"
@@ -326,6 +355,11 @@ vieshow-ximending:
   city: 臺北市
   district: 萬華
   items:
+    - hall: "2 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: ""
+      seat_note: ""
     - hall: "3 廳"
       format: 2D 廳
       recommended_rows: "3"
@@ -376,6 +410,11 @@ showtime-dajudan:
       translations:
         ja:
           seat_note: '椅子が本当に心地いい……'
+    - hall: "13 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: ""
+      seat_note: ""
     - hall: "14 廳"
       format: 4DX
       recommended_rows: "3"
@@ -567,6 +606,11 @@ showtime-ximending:
   city: 臺北市
   district: 萬華
   items:
+    - hall: "5 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: ""
+      seat_note: ""
     - hall: "7 廳"
       format: 2D 廳
       recommended_rows: ""
@@ -644,6 +688,13 @@ lux-cinema:
   city: 臺北市
   district: 萬華
   items:
+    - hall: "1 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: 巨幕廳，這廳可以去
+      translations:
+        ja:
+          hall_note: '大型スクリーンのシアター。ここはおすすめ'
     - hall: "3 廳"
       format: 2D 廳
       recommended_rows: "2"
@@ -685,6 +736,11 @@ ambassador-changchun:
         ja:
           hall_note: '音は意外と悪くない'
           seat_note: '2 列目は少し見上げる。3 列目は映像がやや物足りない'
+    - hall: "11 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: ""
+      seat_note: ""
     - hall: "12 廳"
       format: 2D 廳
       recommended_rows: "2~3"
@@ -908,3 +964,63 @@ vieshow-tainan-fe21:
         ja:
           hall_note: '音も映像もまずまず'
           seat_note: '理想的'
+
+
+showtime-xinxin:
+  name: 台北欣欣秀泰影城
+  lat: 25.0541497
+  lon: 121.5259867
+  osm_type: node
+  osm_id: 2533594393
+  address: 台北市中山區林森北路247號
+  country: 臺灣
+  city: 臺北市
+  district: 中山
+  items:
+    - hall: "4 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: ""
+      seat_note: ""
+
+
+machi-cinema:
+  name: 鴻金寶麻吉影城
+  lat: 25.0230096
+  lon: 121.4248384
+  osm_type: node
+  osm_id: 4433363489
+  address: 新北市新莊區民安路188巷5號
+  country: 臺灣
+  city: 新北市
+  district: 新莊
+  items:
+    - hall: "5 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: 畫面和音響都不怎麼樣
+      seat_note: ""
+      translations:
+        ja:
+          hall_note: '映像も音響もいまひとつだ'
+
+
+in89-ximending:
+  name: 台北西門 in89 豪華影城
+  lat: 25.0456174
+  lon: 121.5039811
+  osm_type: way
+  osm_id: 265563034
+  address: 台北市萬華區武昌街二段89號
+  country: 臺灣
+  city: 臺北市
+  district: 萬華
+  items:
+    - hall: "6 廳"
+      recommended_rows: ""
+      alt_rows: ""
+      hall_note: 畫面和音響都不怎麼樣。已歇業
+      seat_note: ""
+      translations:
+        ja:
+          hall_note: '映像も音響もいまひとつだ。すでに閉館している'
