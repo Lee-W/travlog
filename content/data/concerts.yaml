@@ -1,6 +1,30 @@
 # 演唱會紀錄
 # fields: flag, title ({text, href} 或純字串), date, venue ({text, href} 或純字串), reviews (選填)
 
+- flag: 🇯🇵
+  title:
+    text: "Ave Mujica 7th LIVE「Virtus」DAY2"
+    href: https://bang-dream.com/events/avemujica_7th/
+  date: 2026-10-25
+  year: 2026
+  venue_ref: keio-arena-tokyo
+
+- flag: 🇹🇼
+  title:
+    text: "Ave Mujica LIVE TOUR 2026「Exitus」台北追加公演 DAY2"
+    href: https://bang-dream.com/avemujica_livetour_taipei/
+  date: 2026-08-09
+  year: 2026
+  venue_ref: linkou-gymnasium
+
+- flag: 🇹🇼
+  title:
+    text: "Ave Mujica LIVE TOUR 2026「Exitus」台北追加公演 DAY1"
+    href: https://bang-dream.com/avemujica_livetour_taipei/
+  date: 2026-08-08
+  year: 2026
+  venue_ref: linkou-gymnasium
+
 - flag: 🇹🇼
   title:
     text: "櫻川惠・小日向美香 Special Party in Taipei"

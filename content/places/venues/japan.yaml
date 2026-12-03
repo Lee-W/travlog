@@ -15,6 +15,15 @@ locations:
     district: 横浜
     address: 神奈川県横浜市西区高島二丁目1
 
+  - id: keio-arena-tokyo
+    name: 京王アリーナ TOKYO
+    place_type: 體育館
+    lat: 35.6651
+    lon: 139.5242
+    city: 東京
+    district: 調布
+    address: 東京都調布市西町
+
   - id: pacifico-yokohama-national-hall
     name: 橫濱國際平和會議場 國立大廳
     place_type: 會議場
