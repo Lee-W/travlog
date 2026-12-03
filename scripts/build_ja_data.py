@@ -11,7 +11,7 @@ The place tree is here for the same reason. Its note fields carry their own
 `translations.ja` block, which pelican-osm projects per component language
 (`OSM_TRANSLATIONS`), but country / city / district / venue names are
 `place_list` grouping keys and the plugin refuses to translate those, so they
-are still swapped here.
+are still swapped here along with numbered screen labels.
 
 `pelicanconf.py` points the subsite at these trees with `TABULAR_DATA_ROOT`
 and `OSM_PLACES_ROOT`, so the `.md` pages keep the same
@@ -25,6 +25,7 @@ livereload/reserve), which call it automatically.
 from __future__ import annotations
 
 import os
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -76,6 +77,7 @@ PLACE_NAMES = {
     "東區": "東区",
     "歸仁區": "帰仁区",
     "新莊區": "新荘区",
+    "新莊": "新荘",
     "林口區": "林口区",
     "士林區": "士林区",
     "萬華區": "万華区",
@@ -95,6 +97,9 @@ VENUE_NAMES = {
     "林口體育館": "林口体育館",
     "大佳河濱公園": "大佳河浜公園",
     "台北南港展覽館一館四樓": "台北南港展覧館 1館4階",
+    "台北欣欣秀泰影城": "台北欣欣秀泰シネマ",
+    "鴻金寶麻吉影城": "鴻金宝麻吉シネマ",
+    "台北西門 in89 豪華影城": "台北西門 in89 豪華シネマ",
 }
 PLACE_FIELDS = ("country", "city", "district", "state", "region")
 
@@ -128,13 +133,11 @@ def localize(rows: Any) -> tuple[Any, int]:
 
 
 def localize_places(node: Any) -> int:
-    """Rewrite place fields in place; return how many values changed.
+    """Rewrite place names and numbered screen labels in place.
 
-    One rule: known place names are swapped for their Japanese spelling. Note
-    fields are not handled here — those carry a per-record `translations.ja`
+    Return how many values changed. Note fields carry a per-record `translations.ja`
     block that pelican-osm projects itself (`OSM_TRANSLATIONS` in
-    `pelicanconf.py`). What is left are the names the plugin refuses to
-    translate because they are `place_list` grouping keys.
+    `pelicanconf.py`).
     """
     changed = 0
     if isinstance(node, dict):
@@ -146,6 +149,10 @@ def localize_places(node: Any) -> int:
         name = node.get("name")
         if isinstance(name, str) and name.strip() in VENUE_NAMES:
             node["name"] = VENUE_NAMES[name.strip()]
+            changed += 1
+        hall = node.get("hall")
+        if isinstance(hall, str) and (match := re.fullmatch(r"([0-9]+) 廳", hall)):
+            node["hall"] = f"スクリーン{match[1]}"
             changed += 1
         for value in list(node.values()):
             changed += localize_places(value)
@@ -224,11 +231,11 @@ def main() -> int:
         return localize_places(document)
 
     data_files, swapped = copy_tree(SOURCE, TARGET, promote_titles)
-    place_files, renamed = copy_tree(PLACES_SOURCE, PLACES_TARGET, rename_places)
+    place_files, localized = copy_tree(PLACES_SOURCE, PLACES_TARGET, rename_places)
 
     print(
         f"ja data: {data_files} data files ({swapped} native titles promoted), "
-        f"{place_files} place files ({renamed} place names localized)"
+        f"{place_files} place files ({localized} place values localized)"
     )
     return 0
 
