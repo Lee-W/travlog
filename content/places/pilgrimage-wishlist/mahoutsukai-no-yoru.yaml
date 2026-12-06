@@ -1,0 +1,18 @@
+work: 魔法使之夜 | 魔法使いの夜
+tags: [動畫]
+locations:
+- name: 八千代公園
+  place_type: 公園
+  lat: 35.7239659
+  lon: 140.1117699
+  osm_type: way
+  osm_id: 269208573
+  notes: ''
+  country: 日本
+  city: 千葉
+  tags: []
+  images: []
+  urls: []
+  translations:
+    ja:
+      notes: ''
