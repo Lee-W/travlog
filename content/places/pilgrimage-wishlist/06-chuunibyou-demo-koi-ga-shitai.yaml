@@ -20,3 +20,16 @@ locations:
   tags: []
   images: []
   urls: []
+- name: 旧伊庭家住宅
+  lat: 35.1385241
+  lon: 136.136272
+  notes: 小鳥遊六花祖父母家的原型。
+  country: 日本
+  city: 滋賀
+  tags: []
+  images: []
+  urls:
+  - label: 滋賀縣觀光官網
+    href: https://www.biwako-visitors.jp/spot/detail/9766/
+  - label: X 貼文
+    href: https://x.com/roootbeeerraag/status/2129694849695940621
