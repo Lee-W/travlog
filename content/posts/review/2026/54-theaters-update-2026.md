@@ -1,11 +1,10 @@
 Title: 2026 去過的幾間電影院
-Date: 2026-12-03 14:40 +0900
+Date: 2026-12-07 10:56 +0900
 Category: Review
 Tags: Movie, 電影院
 Slug: theaters-update-2026
 Authors: Wei Lee
 Lang: zh-tw
-Status: draft
 
 今年把[電影院座位個人喜好]({filename}/pages/theaters-preference.md)從手寫表格改成了地圖
 順便把今年去過的電影院、坐過的影廳都補了進去
