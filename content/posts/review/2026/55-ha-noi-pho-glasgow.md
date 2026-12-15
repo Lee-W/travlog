@@ -1,13 +1,12 @@
 Title: Ha Noi Pho
 Subtitle: 河粉導師的新題目
-Date: 2026-12-15 10:24 +0900
+Date: 2026-12-16 00:32 +0900
 Category: Review
 Tags: Food, 越式河粉, 娃: 小睦
 Slug: ha-noi-pho-glasgow
 Cover: /images/post-images/2026/ha-noi-pho-glasgow/pho-with-plush.jpeg
 Authors: Wei Lee
 Lang: zh-tw
-Status: draft
 
 碩人在[河粉與 Pixel Area]提到我是他的河粉導師
 既然都被叫導師了，而且之前出的河粉題也都被答完了
