@@ -24,3 +24,8 @@ Lang: ja
 
 {% place_list restaurant/japan.yaml group_by="city" group_summary_at="city" %}
 {% place restaurant/japan.yaml %}
+
+## 英国 / United Kingdom
+
+{% place_list restaurant/uk.yaml group_by="city" group_summary_at="city" %}
+{% place restaurant/uk.yaml %}
