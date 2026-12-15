@@ -1,0 +1,190 @@
+# Blogroll data shared by the blogroll pages (zh-tw / ja).
+# Fields:
+#   name, url   Blog name and link
+#   group       "" (my own subscriptions), community, blogblog, news
+#   note        Optional remark in zh-tw (source language)
+#   badge       Optional badge image URL (hotlinked)
+#   feed        Optional RSS/Atom feed URL; shown as a copy button
+#   translations  Optional per-language (ja) overrides of note
+
+- name: 不寫下來的東西都會被遺忘
+  url: https://blog.wei-lee.me/
+  group: ''
+  note: 我的另一個部落格，主要在寫技術文、書摘，還有各種有的沒的想法
+  feed: https://blog.wei-lee.me/zh-tw/feeds/all.atom.xml
+  translations:
+    ja:
+      note: 私のもうひとつのブログ。技術記事や読書メモ、そのほか雑多な考えごとを書いています
+- name: Huli's blog
+  url: https://blog.huli.tw/
+  group: ''
+  note: 這個部落格之所以會開始就是受到 Huli 大大啟發
+  feed: https://blog.huli.tw/atom.xml
+  translations:
+    ja:
+      note: このブログを始めたのは Huli さんに触発されたからです
+- name: Huli's blog（生活）
+  url: https://life.huli.tw/
+  group: ''
+  feed: https://life.huli.tw/atom.xml
+- name: 烏龜漫遊 2.0
+  url: https://lankudot.airfishlab.com/
+  group: ''
+  note: 現實中真的會一起看電影的朋朋
+  feed: https://lankudot.airfishlab.com/feed.xml
+  translations:
+    ja:
+      note: 実際に一緒に映画を観に行く友人です
+- name: kaze 的不務正業 ACG
+  url: https://aurakaze.blog/
+  group: ''
+  note: '[我心中的作品排名]({filename}/pages/story-ranking.md) 是受到 kaze 啟發，同時也是安排[聖地巡禮]({filename}/pages/pilgrimage.md)時重要的參考部落格'
+  feed: https://aurakaze.blog/feed/
+  translations:
+    ja:
+      note: '[作品ランキング]({filename}/pages/story-ranking-ja.md) は kaze さんに触発されたもので、[聖地巡礼]({filename}/pages/pilgrimage-ja.md)を組むときにも大事な参考にしています'
+- name: カレー補完計畫
+  url: https://typecurry.com/
+  group: ''
+  note: 之前去英國巡禮參考了很多資訊 🙏
+  feed: https://typecurry.com/feed/
+  translations:
+    ja:
+      note: イギリスへ巡礼に行ったとき、たくさん参考にさせてもらいました 🙏
+- name: Code and Me
+  url: https://blog.kyomind.tw/
+  group: ''
+  feed: https://blog.kyomind.tw/atom.xml
+- name: 愷開的部落格
+  url: https://blog.kalan.dev/
+  group: ''
+  feed: https://blog.kalan.dev/rss.xml
+- name: Ivon 的部落格
+  url: https://ivonblog.com/
+  group: ''
+  feed: https://ivonblog.com/index.xml
+- name: SOCOTAKU
+  url: https://socotaku.org/
+  group: ''
+  feed: https://socotaku.org/feed.xml
+- name: 花落時再見
+  url: https://shonm32.com/
+  group: ''
+  feed: https://shonm32.com/feed
+- name: 日名遊實｜一起探索最真實的日本
+  url: https://kalan.blog/
+  group: ''
+  feed: https://kalan.blog/rss/
+- name: Parker Chang's Web
+  url: https://www.parkerchang.life/
+  group: community
+  note: 一直都很喜歡 Parker 大大的文字
+  feed: https://www.parkerchang.life/feed.xml
+  translations:
+    ja:
+      note: Parker さんの文章がずっと好きです
+- name: Jerry Yang's Blog
+  url: https://blog.yangjerry.tw/
+  group: community
+  feed: https://blog.yangjerry.tw/atom.xml
+- name: Wei 自己寫點什麼
+  url: https://weiblog.me/
+  group: community
+  note: BlogBlog 如果有兩個 Wei ，他通常是第一個（因為遲到仔我總是拖拖拉拉）
+  feed: https://weiblog.me/atom.xml
+  translations:
+    ja:
+      note: BlogBlog に Wei がふたりいるとき、たいてい彼が先のほうです（遅刻魔の私はいつもぐずぐずしているので）
+- name: 高見龍
+  url: https://kaochenlong.com/
+  group: community
+  feed: https://kaochenlong.com/feed.rss
+- name: Iqbal's Weblog
+  url: https://iqbalabdullah.net/en/
+  group: community
+  feed: https://iqbalabdullah.net/en/feeds/all.atom.xml
+- name: Core Dispatch
+  url: https://coredispatch.xyz/
+  group: community
+  note: CPython 核心開發的一些紀錄
+  feed: https://coredispatch.xyz/api/feed/rss
+  translations:
+    ja:
+      note: CPython のコア開発まわりの記録
+- name: Toomore Chiang
+  url: https://toomore.net/
+  group: community
+  feed: https://toomore.net/note/feed.xml
+- name: Neil's Blog
+  url: https://blog.neil-lin.com/
+  group: community
+  feed: https://blog.neil-lin.com/rss.xml
+- name: BlogBlog.Club 部落部落俱樂部
+  url: https://blogblog.club/blog
+  group: blogblog
+  note: 大家一起出乃寫部落格啊！
+  feed: https://blogblog.club/blog/rss.xml
+  translations:
+    ja:
+      note: みんなでブログを書こう！
+- name: Wiwi.Blog
+  url: https://wiwi.blog/blog
+  group: blogblog
+- name: yunColorBlog
+  url: https://yuncolorblog.com/
+  group: blogblog
+  feed: https://yuncolorblog.com/index.xml
+- name: LQ7 的創作與想像
+  url: https://lq7.tw/
+  group: blogblog
+  note: 宇宙中第一個在我的部落格留言的大大，給了我繼續寫文章的動力！
+  feed: https://lq7.tw/index.xml
+  translations:
+    ja:
+      note: この宇宙で最初に私のブログにコメントをくれた方。書き続ける力をもらいました！
+- name: Shuo-jen Blog
+  url: https://shuojen.com/blog
+  group: blogblog
+  note: 曾特別寫文章推薦我的部落格，也讓我更有繼續寫作的動力！
+  feed: https://shuojen.com/blog/rss.xml
+  translations:
+    ja:
+      note: わざわざ私のブログを紹介する記事を書いてくれました。おかげでもっと書きたくなりました！
+- name: 資工小廢物 - JN
+  url: https://blog.giveanornot.com/
+  group: blogblog
+  note: 部落格很漂亮！直接讓我放棄花時間調部落格主題，認真回來寫文章（？！）
+  badge: https://blog.giveanornot.com/logo.webp
+  feed: https://blog.giveanornot.com/index.xml
+  translations:
+    ja:
+      note: ブログがきれい！テーマをいじる時間をあきらめて、記事を書くほうに戻る気になりました（？！）
+- name: 只贏
+  url: https://www.onlywin.work/
+  group: blogblog
+  feed: https://www.onlywin.work/feed
+- name: ikuka 的第一個家
+  url: https://blog.ikukaroom.com/
+  group: blogblog
+  feed: https://ikuka.blog/blog/rss.xml
+- name: Eddie Lv
+  url: https://eddielv.com/
+  group: blogblog
+  feed: https://eddielv.com/index.xml
+- name: Shuyu Pixelart
+  url: https://shuyulin1127.com
+  group: blogblog
+  note: Pixel Art 超可愛！
+  badge: https://bear-images.sfo2.cdn.digitaloceanspaces.com/shuyulin1127/shuyupixelart_88x31.gif
+  feed: https://shuyulin1127.com/feed/
+  translations:
+    ja:
+      note: ピクセルアートがとてもかわいい！
+- name: 報導者 The Reporter
+  url: https://www.twreporter.org/
+  group: news
+  note: 其實還是聽 [Podcast](https://www.twreporter.org/categories/podcast/the-real-story) 居多，但有時候會看一下
+  feed: https://www.twreporter.org/a/rss2.xml
+  translations:
+    ja:
+      note: 実際は [Podcast](https://www.twreporter.org/categories/podcast/the-real-story) を聴くことのほうが多いですが、ときどき読みます
