@@ -1,0 +1,20 @@
+# 去過的餐廳
+#
+# rating 是選填：有評分代表「還想不想再去」；旅途中一次性的店留空。
+
+country: 英國
+
+locations:
+  - id: ha-noi-pho
+    name: Ha Noi Pho
+    icon: 🍲
+    lat: 55.858963
+    lon: -4.2571057
+    osm_type: node
+    osm_id: 12605979477
+    address: 27 Union St, Glasgow G1 3RB
+    city: Glasgow
+    tags: [越式河粉]
+    urls:
+      - label: "Ha Noi Pho"
+        href: "{filename}/posts/review/2026/ha-noi-pho-glasgow.md"
