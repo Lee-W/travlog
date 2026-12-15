@@ -259,6 +259,22 @@ TABULAR_REF_HREF_TEMPLATE = (
     "|https://www.openstreetmap.org/?mlat={lat}&mlon={lon}#map=17/{lat}/{lon}"
 )
 
+# Blogroll cards (content/data/blogroll.yaml): the ja note lives in each record's
+# `translations.ja` block, and the group titles and copy-button text are mapped
+# here. The ja subsite inherits these from the main settings. The site has no en
+# pages, so only zh-TW and ja are listed.
+TABULAR_TRANSLATIONS = {"fields": ["note"], "source_lang": "zh-TW"}
+TABULAR_FIELD_LABELS = {
+    "feed": {"zh-TW": "複製 RSS", "ja": "RSS をコピー"},
+}
+TABULAR_GROUP_LABELS = {
+    "group": {
+        "community": {"zh-TW": "社群夥伴", "ja": "コミュニティの仲間"},
+        "blogblog": {"zh-TW": "BlogBlog 宇宙", "ja": "BlogBlog ユニバース"},
+        "news": {"zh-TW": "新聞媒體", "ja": "ニュースメディア"},
+    },
+}
+
 # One view for both languages: pelican-tabular resolves labels, messages and
 # the translated `title` from the component's language (the page's `Lang`).
 TABULAR_VIEWS = {"works": view_config()}
