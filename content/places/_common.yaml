@@ -67,12 +67,17 @@ $defs:
         title: 喜好程度
         minimum: 1
         maximum: 5
+        x-osm-list-i18n:
+          title:
+            en: Rating
+            ja: お気に入り度
       visit_note:
         type: string
         title: 造訪備註
         x-osm-list-i18n:
           title:
             en: Visit note
+            ja: 訪問メモ
 
   # city：全部 7 檔共用，唯一橫跨所有領域的地理欄位
   # （lat/lon/country/district 各領域 title 或 hidden 不同，留在引用端覆寫）。
