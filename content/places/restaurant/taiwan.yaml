@@ -224,6 +224,7 @@ locations:
   - id: lujiao-coffee
     name: 鹿角咖啡
     icon: ☕
+    rating: 3
     lat: 24.3956050
     lon: 120.7853329
     osm_type: node
@@ -236,6 +237,7 @@ locations:
   - id: animate-gratte-ximen
     name: animate POP-UP SHOP & Gratte 西門站
     icon: ☕
+    rating: 3.5
     lat: 25.044025
     lon: 121.508674
     address: 臺北市中正區中華路一段51-1號 & 5號專櫃地下一樓

@@ -8,6 +8,7 @@ locations:
   - id: itohkyuemon
     name: 伊藤久右衛門
     icon: 🍵
+    rating: 4
     lat: 34.8913380
     lon: 135.8062039
     osm_type: node
@@ -16,10 +17,14 @@ locations:
     district: 宇治市
     address: 京都府宇治市平等院表参道
     tags: [抹茶, 和菓子]
+    urls:
+      - label: "2023 Aimer Tour 關西、名古屋行程"
+        href: "{filename}/posts/travel/2023/02-2023-aimer-tour-kansai-nagoya-itinerary.md"
 
   - id: kamiya-bar
     name: 神谷バー
     icon: 🍸
+    rating: 4
     lat: 35.7109207
     lon: 139.7975062
     osm_type: node
@@ -28,10 +33,14 @@ locations:
     district: 台東区
     address: 東京都台東区浅草一丁目1
     tags: [酒吧]
+    urls:
+      - label: "2023 巴哈動漫朝聖團"
+        href: "{filename}/posts/travel/2023/04-bahamut-anime-tourism-2023.md"
 
   - id: kosaku-yamanakako
     name: 小作 山中湖店
     icon: 🍜
+    rating: 4
     lat: 35.4138755
     lon: 138.8603629
     osm_type: node
@@ -40,3 +49,6 @@ locations:
     district: 山中湖村
     address: 山梨県南都留郡山中湖村国道138号
     tags: [ほうとう]
+    urls:
+      - label: "Day 1 前往山中湖"
+        href: "{filename}/posts/travel/2025/02-2024-mt-fugi-biking-day-1.md"

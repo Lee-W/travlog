@@ -22,10 +22,10 @@ Lang: zh-tw
 
 ## 日本 / Japan
 
-{% place_list restaurant/japan.yaml group_by="city" group_summary_at="city" %}
+{% place_list restaurant/japan.yaml group_by="city,district" group_summary_at="city,district" %}
 {% place restaurant/japan.yaml %}
 
 ## 英國 / United Kingdom
 
-{% place_list restaurant/uk.yaml group_by="city" group_summary_at="city" %}
+{% place_list restaurant/uk.yaml group_by="city,district" group_summary_at="city,district" %}
 {% place restaurant/uk.yaml %}
