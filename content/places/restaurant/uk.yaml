@@ -8,12 +8,14 @@ locations:
   - id: ha-noi-pho
     name: Ha Noi Pho
     icon: 🍲
+    rating: 4.8
     lat: 55.858963
     lon: -4.2571057
     osm_type: node
     osm_id: 12605979477
     address: 27 Union St, Glasgow G1 3RB
     city: Glasgow
+    district: City Centre
     tags: [越式河粉]
     urls:
       - label: "Ha Noi Pho"
