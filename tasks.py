@@ -421,9 +421,15 @@ def security_check(c):
             "uv export --frozen --no-hashes --format requirements-txt "
             f"-o {shlex.quote(requirements_path)}"
         )
+        # Pillow has no patched release for GHSA-rr9w-vmjp-9cg9 yet.
+        # We don't use ImageMath division or modulo. Recheck on any version change.
+        pillow_exception = ""
+        if "pillow==13.0.0" in Path(requirements_path).read_text().splitlines():
+            pillow_exception = " --ignore-vuln CVE-2026-137940"
         c.run(
             f"uv run --no-sync pip-audit -r {shlex.quote(requirements_path)} "
             "--disable-pip --no-deps --ignore-vuln CVE-2026-4539"
+            f"{pillow_exception}"
         )
     finally:
         Path(requirements_path).unlink(missing_ok=True)
