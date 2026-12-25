@@ -28,6 +28,7 @@ locations:
   notes: ""
   date:
   - '2023-05-27'
+  - '2026-11-07'
   country: 日本
   city: 山梨
   tags:
@@ -35,6 +36,8 @@ locations:
   images:
   - /images/pilgrimage/19-yuru-camp/Shimobe-junior-high.JPG
   - /images/pilgrimage/19-yuru-camp/Shimobe-junior-high-1.JPG
+  - /images/pilgrimage/19-yuru-camp/shimobe-junior-high-schoolyard-camp.jpeg
+  - /images/pilgrimage/19-yuru-camp/shimobe-junior-high-banner.jpeg
   urls: []
 - name: 本棲高校野外活動部社辦
   place_type: 學校
@@ -98,11 +101,14 @@ locations:
   place_type: 露營地
   lat: 35.47335774834706
   lon: 138.57474790674635
+  osm_type: node
+  osm_id: 6031732496
   notes: ""
   date:
   - '2023-11-12'
   - '2023-11-11'
   - '2023-11-12'
+  - '2026-11-06'
   country: 日本
   city: 山梨
   tags:
@@ -111,6 +117,7 @@ locations:
   - "/images/pilgrimage/19-yuru-camp/Kouan.JPG"
   - /images/pilgrimage/19-yuru-camp/Kouan-1.JPG
   - /images/pilgrimage/19-yuru-camp/Kouan-2.JPG
+  - /images/pilgrimage/19-yuru-camp/kouan-motosuko-sunrise.jpeg
   urls: []
 - name: セルバ みのぶ店
   lat: 35.432911
@@ -141,14 +148,22 @@ locations:
   place_type: 神社
   lat: 35.233657
   lon: 138.611742
-  notes: ''
-  date: '2023-11-11'
+  osm_type: way
+  osm_id: 268941518
+  notes: 第 2 季第 7 集
+  date:
+  - '2023-11-11'
+  - '2026-11-08'
   country: 日本
   city: 靜岡
   tags: []
   images:
   - /images/pilgrimage/19-yuru-camp/fujisan-hongu-sengen-taisha.JPG
+  - /images/pilgrimage/19-yuru-camp/fujisan-hongu-sengen-taisha-torii.jpeg
   urls: []
+  translations:
+    ja:
+      notes: '2期第7話'
 - name: 道の駅 朝霧高原
   lat: 35.413848
   lon: 138.590786
@@ -202,6 +217,101 @@ locations:
   translations:
     ja:
       notes: '劇場版でなでしこが働いているキャンプ用品店'
+- name: 談合坂SA（下り）
+  lat: 35.63215
+  lon: 139.063903
+  osm_type: way
+  osm_id: 425952250
+  notes: ''
+  date: '2026-11-04'
+  country: 日本
+  city: 山梨
+  tags: []
+  images:
+  - /images/pilgrimage/19-yuru-camp/dangozaka-sa-food-court.jpeg
+  urls: []
+- name: 笛吹川フルーツ公園
+  place_type: 公園
+  lat: 35.701794
+  lon: 138.665497
+  osm_type: relation
+  osm_id: 4202655
+  notes: 第 1 季第 5 集
+  date: '2026-11-05'
+  country: 日本
+  city: 山梨
+  tags: []
+  images:
+  - /images/pilgrimage/19-yuru-camp/fuefukigawa-fruits-park.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '1期第5話'
+- name: ほったらかし温泉
+  lat: 35.706192
+  lon: 138.652419
+  osm_type: node
+  osm_id: 3078012809
+  notes: 第 1 季第 5 集
+  date: '2026-11-05'
+  country: 日本
+  city: 山梨
+  tags: []
+  images:
+  - /images/pilgrimage/19-yuru-camp/hottarakashi-onsen.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '1期第5話'
+- name: 本栖湖公衆トイレ
+  lat: 35.474125
+  lon: 138.574081
+  osm_type: node
+  osm_id: 6031732503
+  notes: 第 1 季第 1 集，撫子睡著的長椅
+  date: '2026-11-06'
+  country: 日本
+  city: 山梨
+  tags: []
+  images:
+  - /images/pilgrimage/19-yuru-camp/motosuko-toilet-bench.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '1期第1話、なでしこが寝ていたベンチ'
+- name: 身延山 奥之院思親閣
+  place_type: 寺院
+  lat: 35.395703
+  lon: 138.4171
+  osm_type: way
+  osm_id: 462886135
+  notes: 第 2 季第 2 集
+  date: '2026-11-06'
+  country: 日本
+  city: 山梨
+  tags: []
+  images:
+  - /images/pilgrimage/19-yuru-camp/minobusan-okunoin-dango.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '2期第2話'
+- name: 御前埼灯台
+  lat: 34.5956
+  lon: 138.225831
+  osm_type: node
+  osm_id: 1804881162
+  notes: 第 2 季第 2 集
+  date: '2026-11-07'
+  country: 日本
+  city: 靜岡
+  tags: []
+  images:
+  - /images/pilgrimage/19-yuru-camp/omaezaki-paw-prints.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '2期第2話'
 - name: だるま山高原レストハウス
   place_type: 展望台
   lat: 34.975925
