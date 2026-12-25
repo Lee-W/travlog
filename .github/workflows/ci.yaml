@@ -67,6 +67,14 @@ jobs:
         run: |
           uv run inv build
 
+      - name: Cache optimized images
+        uses: actions/cache@v6.1.0
+        with:
+          path: .cache/image-optimizer
+          key: image-optimizer-${{ runner.os }}-${{ hashFiles('content/images/**') }}
+          restore-keys: |
+            image-optimizer-${{ runner.os }}-
+
       - name: Check whether pelican public pages is buildable
         run: |
           uv run inv build-publish

@@ -5,7 +5,14 @@ from pelican.plugins.i18n_feeds import feed_settings
 
 sys.path.append(os.curdir)
 from pelicanconf import *
-from pelicanconf import HOST, I18N_SUBSITES, LANGUAGE_NAMES, SITENAME, SOCIAL
+from pelicanconf import (
+    HOST,
+    I18N_SUBSITES,
+    IMAGE_OPTIMIZER,
+    LANGUAGE_NAMES,
+    SITENAME,
+    SOCIAL,
+)
 
 SITEURL = f"https://{HOST}"
 STATIC_SITEURL = SITEURL
@@ -40,6 +47,7 @@ I18N_FEEDS_URL_AS_ID = True
 I18N_FEEDS_KEEP_ID_PREFIXES = ["feeds/"]
 
 DELETE_OUTPUT_DIRECTORY = True
+IMAGE_OPTIMIZER = {**IMAGE_OPTIMIZER, "enabled": True}
 DRAFT_SAVE_AS = ""
 DRAFT_URL = ""
 DRAFT_LANG_SAVE_AS = ""

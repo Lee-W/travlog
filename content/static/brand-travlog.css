@@ -102,3 +102,8 @@ body.site-travlog {
   width: 100%;
   max-width: none;
 }
+
+/* Match Attila's spacing for standalone images wrapped by the optimizer. */
+.post-content > p:has(> picture:only-child) {
+  margin: calc(var(--flow-block) - var(--flow)) 0 var(--flow-block);
+}
