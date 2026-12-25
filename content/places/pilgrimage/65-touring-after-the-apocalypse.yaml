@@ -1,0 +1,19 @@
+work: 末世二輪之旅 | 終末ツーリング
+tags: [動畫]
+locations:
+- name: アネスト岩田スカイラウンジ
+  lat: 35.184211
+  lon: 139.048858
+  osm_type: way
+  osm_id: 391191932
+  notes: 第 1 集
+  date: '2026-12-14'
+  country: 日本
+  city: 神奈川
+  tags: []
+  images:
+  - /images/pilgrimage/65-touring-after-the-apocalypse/dammtrax-cafe.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第1話'
