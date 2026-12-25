@@ -214,6 +214,7 @@ PLUGINS = [
     "pelican.plugins.on_this_day",
     "pelican.themes.attila.readtime",
     "pelican.plugins.stat",
+    "image_optimizer",
 ]
 PAGEFIND_ENABLED = True
 RANDOM_ARTICLE_BUTTON = True
@@ -242,10 +243,15 @@ SITEMAP = {
 # Local plugins
 LOCAL_PLUGINS = [
     "random_article_subsites",
-    "image_markup",
 ]
 PLUGIN_PATHS = ["plugins"]
 PLUGINS.extend(LOCAL_PLUGINS)
+
+IMAGE_OPTIMIZER = {
+    "selector": ".post-content img",
+    "sizes": "(max-width: 868px) calc(100vw - 48px), 820px",
+}
+
 # pelican-tabular settings
 #
 # 資料列的 <field>_ref 欄位（例如 content/data/concerts.yaml 的 venue_ref）
