@@ -202,3 +202,53 @@ locations:
   translations:
     ja:
       notes: '劇場版でなでしこが働いているキャンプ用品店'
+- name: だるま山高原レストハウス
+  place_type: 展望台
+  lat: 34.975925
+  lon: 138.850875
+  osm_type: node
+  osm_id: 6255412327
+  notes: 第 2 季伊豆露營
+  date: '2026-12-15'
+  country: 日本
+  city: 靜岡
+  tags: []
+  images:
+  - /images/pilgrimage/19-yuru-camp/darumayama-kogen.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '2期の伊豆キャンプ'
+- name: 黄金崎クリスタルパーク
+  lat: 34.844619
+  lon: 138.768386
+  osm_type: node
+  osm_id: 1421003182
+  notes: 千明立牌
+  date: '2026-12-15'
+  country: 日本
+  city: 靜岡
+  tags: []
+  images:
+  - /images/pilgrimage/19-yuru-camp/koganezaki-crystal-park-chiaki.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '千明のパネル'
+- name: 黄金崎
+  place_type: 海岸
+  lat: 34.841592
+  lon: 138.761125
+  osm_type: node
+  osm_id: 1761798194
+  notes: 第 2 季第 11 集
+  date: '2026-12-15'
+  country: 日本
+  city: 靜岡
+  tags: []
+  images:
+  - /images/pilgrimage/19-yuru-camp/koganezaki.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '2期第11話'

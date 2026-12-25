@@ -1,0 +1,130 @@
+work: 畫完這個再去死 | これ描いて死ね
+tags: [動畫]
+locations:
+- name: 岡田港
+  lat: 34.789295
+  lon: 139.391489
+  osm_type: way
+  osm_id: 202529529
+  notes: '第 1 集 出發去 COMITIA'
+  date: '2026-12-18'
+  country: 日本
+  city: 東京
+  tags: []
+  images:
+  - /images/pilgrimage/66-kore-kaite-shine/okada-port.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第1話 コミティアへ出発'
+- name: 元町港
+  lat: 34.751974
+  lon: 139.352501
+  osm_type: node
+  osm_id: 436379033
+  notes: '第 8 集 夏日祭典看煙火'
+  date: '2026-12-18'
+  country: 日本
+  city: 東京
+  tags: []
+  images:
+  - /images/pilgrimage/66-kore-kaite-shine/motomachi-port.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第8話 夏祭りで花火を見る'
+- name: 野田浜
+  place_type: 海岸
+  lat: 34.796564
+  lon: 139.360897
+  osm_type: way
+  osm_id: 538190537
+  notes: '第 9 集 社員全體去海水浴'
+  date: '2026-12-19'
+  country: 日本
+  city: 東京
+  tags: []
+  images:
+  - /images/pilgrimage/66-kore-kaite-shine/nodahama.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第9話 社員みんなで海水浴'
+- name: 泉津の切通し
+  lat: 34.780687
+  lon: 139.419220
+  notes: '第 8 集 手島老師的取材之旅'
+  date: '2026-12-19'
+  country: 日本
+  city: 東京
+  tags: []
+  images:
+  - /images/pilgrimage/66-kore-kaite-shine/senzu-kiridoshi.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第8話 手島先生の取材旅行'
+- name: 筆島
+  lat: 34.706393
+  lon: 139.445134
+  osm_type: node
+  osm_id: 2087049016
+  notes: '第 4 集 帶石龍觀光'
+  date: '2026-12-19'
+  country: 日本
+  city: 東京
+  tags: []
+  images:
+  - /images/pilgrimage/66-kore-kaite-shine/fudeshima.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第4話 石龍を案内する'
+- name: Hav Cafe
+  lat: 34.687467
+  lon: 139.439742
+  notes: '漫畫店的原型'
+  date: '2026-12-19'
+  country: 日本
+  city: 東京
+  tags: []
+  images:
+  - /images/pilgrimage/66-kore-kaite-shine/hav-cafe.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '漫画店のモデル'
+- name: 波浮港
+  lat: 34.687002
+  lon: 139.439226
+  osm_type: node
+  osm_id: 2088173092
+  notes: '第 1 集 上學途中讀《機器太與波可太》'
+  date: '2026-12-19'
+  country: 日本
+  city: 東京
+  tags: []
+  images:
+  - /images/pilgrimage/66-kore-kaite-shine/habu-port.jpeg
+  - /images/pilgrimage/66-kore-kaite-shine/habu-port-odoriko-slope.jpeg
+  - /images/pilgrimage/66-kore-kaite-shine/habu-port-street.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第1話 通学中に『ロボ太とポコ太』を読む'
+- name: 地層大切断面
+  lat: 34.702449
+  lon: 139.374613
+  osm_type: node
+  osm_id: 5243569121
+  notes: '第 8 集 手島老師的取材之旅'
+  date: '2026-12-19'
+  country: 日本
+  city: 東京
+  tags: []
+  images:
+  - /images/pilgrimage/66-kore-kaite-shine/chisou-daisetsudanmen.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第8話 手島先生の取材旅行'
