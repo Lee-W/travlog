@@ -1,0 +1,90 @@
+work: 可以幫忙洗乾淨嗎？ | 綺麗にしてもらえますか。
+tags: [動畫]
+locations:
+- name: 熱海親水公園
+  place_type: 公園
+  lat: 35.094089
+  lon: 139.075256
+  osm_type: node
+  osm_id: 5603023726
+  notes: ''
+  date: '2026-12-17'
+  country: 日本
+  city: 靜岡
+  tags: []
+  images:
+  - /images/pilgrimage/64-wash-it-all-away/atami-shinsui-park.jpeg
+  urls: []
+- name: ムーンテラス
+  lat: 35.096336
+  lon: 139.076447
+  osm_type: relation
+  osm_id: 15979932
+  notes: 第 6 集
+  date: '2026-12-17'
+  country: 日本
+  city: 靜岡
+  tags: []
+  images:
+  - /images/pilgrimage/64-wash-it-all-away/moon-terrace.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第6話'
+- name: 熱海銀座商店街
+  lat: 35.096456
+  lon: 139.074417
+  notes: 第 7、9 集
+  date: '2026-12-17'
+  country: 日本
+  city: 靜岡
+  tags: []
+  images:
+  - /images/pilgrimage/64-wash-it-all-away/atami-ginza.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第7・9話'
+- name: 熱海シェーブアイスMIYASAKA
+  lat: 35.098739
+  lon: 139.069458
+  notes: 金目洗衣店的位置原型
+  date: '2026-12-17'
+  country: 日本
+  city: 靜岡
+  tags: []
+  images:
+  - /images/pilgrimage/64-wash-it-all-away/shave-ice-miyasaka.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '金目クリーニングの位置のモデル'
+- name: 青木パン店
+  lat: 35.095219
+  lon: 139.068969
+  notes: 第 2 集
+  date: '2026-12-17'
+  country: 日本
+  city: 靜岡
+  tags: []
+  images:
+  - /images/pilgrimage/64-wash-it-all-away/aoki-bakery.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第2話'
+- name: 阿由美橋
+  place_type: 橋
+  lat: 35.094556
+  lon: 139.071992
+  notes: 第 4 集太鼓練習
+  date: '2026-12-17'
+  country: 日本
+  city: 靜岡
+  tags: []
+  images:
+  - /images/pilgrimage/64-wash-it-all-away/ayumi-bridge.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第4話 太鼓の練習'

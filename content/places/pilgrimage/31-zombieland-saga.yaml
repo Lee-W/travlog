@@ -25,3 +25,111 @@ locations:
   images:
   - /images/pilgrimage/31-zombieland-saga/karatsu-city-history-and-folklore-museum.JPG  # wrong GPS
   urls: []
+- name: 武雄温泉物産館
+  lat: 33.196572
+  lon: 130.032683
+  osm_type: way
+  osm_id: 454775415
+  notes: '店內貼著台灣版劇場版海報'
+  date: '2026-11-21'
+  country: 日本
+  city: 佐賀
+  tags: []
+  images:
+  - /images/pilgrimage/31-zombieland-saga/takeo-taiwan-movie-poster.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '店内に台湾版の劇場版ポスター'
+- name: 伊万里湾大花火 七ツ島会場
+  lat: 33.329239
+  lon: 129.836503
+  notes: '劇場版相關：Cygames presents 伊万里湾大花火 2026 聯名看板'
+  date: '2026-11-21'
+  country: 日本
+  city: 佐賀
+  tags: []
+  images:
+  - /images/pilgrimage/31-zombieland-saga/imari-hanabi-2026.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '劇場版関連：Cygames presents 伊万里湾大花火2026のコラボ看板'
+- name: ドライブイン鳥 伊万里店
+  lat: 33.287056
+  lon: 129.902206
+  notes: '第 5 集拍 CM'
+  date: '2026-11-21'
+  country: 日本
+  city: 佐賀
+  tags: []
+  images:
+  - /images/pilgrimage/31-zombieland-saga/drive-in-tori-imari.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '第5話のCM撮影'
+- name: 武雄温泉新館
+  lat: 33.196556
+  lon: 130.014328
+  osm_type: node
+  osm_id: 5228408622
+  notes: '劇場版舞台'
+  date: '2026-11-22'
+  country: 日本
+  city: 佐賀
+  tags: []
+  images:
+  - /images/pilgrimage/31-zombieland-saga/takeo-onsen-shinkan-bath.jpeg
+  - /images/pilgrimage/31-zombieland-saga/takeo-onsen-shinkan-tatami-room.jpeg
+  - /images/pilgrimage/31-zombieland-saga/takeo-onsen-shinkan-corridor.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '劇場版の舞台'
+- name: Cygames 佐賀ビル
+  lat: 33.265008
+  lon: 130.301042
+  osm_type: way
+  osm_id: 1090453469
+  notes: '劇場版中被襲擊；Cygames 是本作的共同企畫公司之一'
+  date: '2026-11-22'
+  country: 日本
+  city: 佐賀
+  tags: []
+  images:
+  - /images/pilgrimage/31-zombieland-saga/cygames-saga.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '劇場版で襲撃される。Cygamesは本作の共同企画会社のひとつ'
+- name: 佐賀駅
+  place_type: 車站
+  lat: 33.264461
+  lon: 130.297578
+  osm_type: way
+  osm_id: 529897811
+  notes: ''
+  date: '2026-11-22'
+  country: 日本
+  city: 佐賀
+  tags: []
+  images:
+  - /images/pilgrimage/31-zombieland-saga/saga-station.jpeg
+  urls: []
+- name: 九州佐賀国際空港
+  lat: 33.153531
+  lon: 130.303650
+  osm_type: way
+  osm_id: 152957071
+  notes: '劇場版台詞中提到'
+  date: '2026-11-23'
+  country: 日本
+  city: 佐賀
+  tags: []
+  images:
+  - /images/pilgrimage/31-zombieland-saga/saga-airport.jpeg
+  urls: []
+  translations:
+    ja:
+      notes: '劇場版の台詞に登場'
