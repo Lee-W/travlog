@@ -1,5 +1,5 @@
 Title: 最近走過的幾個聖地，2026 年冬
-Date: 2026-12-25 21:16 +0900
+Date: 2026-12-27 10:35 +0900
 Category: Travel
 Tags: Japan, 聖地巡禮, 搖曳露營△
 Slug: pilgrimage-map-update-2026-winter
