@@ -57,6 +57,7 @@ ARTICLE_SAVE_AS = "posts/{category}/{date:%Y}/{date:%m}/{slug}/index.html"
 STATIC_PATHS = ["images", "extra", "static"]
 EXTRA_PATH_METADATA = {
     "extra/robots.txt": {"path": "robots.txt"},
+    "extra/security.txt": {"path": ".well-known/security.txt"},
     "extra/favicon.ico": {"path": "favicon.ico"},
     "extra/favicon-16.png": {"path": "favicon-16.png"},
     "extra/favicon-32.png": {"path": "favicon-32.png"},
